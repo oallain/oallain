@@ -11,16 +11,16 @@ I'm Olivier, a web developer/architecte in the Bordeaux (France) area.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#124](https://github.com/mousawm/sweet-home/pull/124) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-2. 💪 Opened PR [#126](https://github.com/mousawm/sweet-home/pull/126) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-3. 🗣 Commented on [#124](https://github.com/mousawm/sweet-home/pull/124#issuecomment-7255054241) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-4. 💪 Opened PR [#124](https://github.com/mousawm/sweet-home/pull/124) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-5. 💪 Opened PR [#233](https://github.com/synolia/SyliusAkeneoPlugin/pull/233) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
-6. 💪 Opened PR [#232](https://github.com/synolia/SyliusAkeneoPlugin/pull/232) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
-7. 💪 Opened PR [#231](https://github.com/synolia/SyliusAkeneoPlugin/pull/231) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
-8. 💪 Opened PR [#127](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/127) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
-9. 💪 Opened PR [#30](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/30) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
-10. 💪 Opened PR [#29](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/29) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
+1. 🎉 Merged PR [#126](https://github.com/mousawm/sweet-home/pull/126) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
+2. 🗣 Commented on [#126](https://github.com/mousawm/sweet-home/pull/126#issuecomment-7272812675) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
+3. 🎉 Merged PR [#124](https://github.com/mousawm/sweet-home/pull/124) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
+4. 💪 Opened PR [#126](https://github.com/mousawm/sweet-home/pull/126) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
+5. 🗣 Commented on [#124](https://github.com/mousawm/sweet-home/pull/124#issuecomment-7255054241) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
+6. 💪 Opened PR [#124](https://github.com/mousawm/sweet-home/pull/124) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
+7. 💪 Opened PR [#233](https://github.com/synolia/SyliusAkeneoPlugin/pull/233) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+8. 💪 Opened PR [#232](https://github.com/synolia/SyliusAkeneoPlugin/pull/232) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+9. 💪 Opened PR [#231](https://github.com/synolia/SyliusAkeneoPlugin/pull/231) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+10. 💪 Opened PR [#127](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/127) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
 <!--END_SECTION:activity-->
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oallain&show_icons=true&locale=en" alt="oallain" /></p>
