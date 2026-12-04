@@ -11,16 +11,16 @@ I'm Olivier, a web developer/architecte in the Bordeaux (France) area.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#79](https://github.com/synolia/SyliusGDPRPlugin/pull/79) in [synolia/SyliusGDPRPlugin](https://github.com/synolia/SyliusGDPRPlugin)
-2. 💪 Opened PR [#79](https://github.com/synolia/SyliusGDPRPlugin/pull/79) in [synolia/SyliusGDPRPlugin](https://github.com/synolia/SyliusGDPRPlugin)
-3. 🎉 Merged PR [#126](https://github.com/mousawm/sweet-home/pull/126) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-4. 🗣 Commented on [#126](https://github.com/mousawm/sweet-home/pull/126#issuecomment-7272812675) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-5. 🎉 Merged PR [#124](https://github.com/mousawm/sweet-home/pull/124) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-6. 💪 Opened PR [#126](https://github.com/mousawm/sweet-home/pull/126) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-7. 🗣 Commented on [#124](https://github.com/mousawm/sweet-home/pull/124#issuecomment-7255054241) in [mousawm/sweet-home](https://github.com/mousawm/sweet-home)
-8. 💪 Opened PR [#232](https://github.com/synolia/SyliusAkeneoPlugin/pull/232) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
-9. 💪 Opened PR [#231](https://github.com/synolia/SyliusAkeneoPlugin/pull/231) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
-10. 💪 Opened PR [#127](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/127) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+1. 🎉 Merged PR [#33](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/33) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
+2. 🎉 Merged PR [#233](https://github.com/synolia/SyliusAkeneoPlugin/pull/233) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+3. 💪 Opened PR [#33](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/33) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
+4. 🎉 Merged PR [#129](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/129) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+5. 🎉 Merged PR [#127](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/127) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+6. 🎉 Merged PR [#126](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/126) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+7. 🎉 Merged PR [#125](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/125) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+8. 🎉 Merged PR [#28](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/28) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
+9. 🎉 Merged PR [#68](https://github.com/synolia/SyliusMaintenancePlugin/pull/68) in [synolia/SyliusMaintenancePlugin](https://github.com/synolia/SyliusMaintenancePlugin)
+10. 🎉 Merged PR [#66](https://github.com/synolia/SyliusMaintenancePlugin/pull/66) in [synolia/SyliusMaintenancePlugin](https://github.com/synolia/SyliusMaintenancePlugin)
 <!--END_SECTION:activity-->
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oallain&show_icons=true&locale=en" alt="oallain" /></p>
