@@ -11,16 +11,16 @@ I'm Olivier, a web developer/architecte in the Bordeaux (France) area.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#33](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/33) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
-2. 🎉 Merged PR [#233](https://github.com/synolia/SyliusAkeneoPlugin/pull/233) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
-3. 💪 Opened PR [#33](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/33) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
-4. 🎉 Merged PR [#129](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/129) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
-5. 🎉 Merged PR [#127](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/127) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
-6. 🎉 Merged PR [#126](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/126) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
-7. 🎉 Merged PR [#125](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/125) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
-8. 🎉 Merged PR [#28](https://github.com/synolia/SyliusAdminOAuthPlugin/pull/28) in [synolia/SyliusAdminOAuthPlugin](https://github.com/synolia/SyliusAdminOAuthPlugin)
-9. 🎉 Merged PR [#68](https://github.com/synolia/SyliusMaintenancePlugin/pull/68) in [synolia/SyliusMaintenancePlugin](https://github.com/synolia/SyliusMaintenancePlugin)
-10. 🎉 Merged PR [#66](https://github.com/synolia/SyliusMaintenancePlugin/pull/66) in [synolia/SyliusMaintenancePlugin](https://github.com/synolia/SyliusMaintenancePlugin)
+1. 🚀 Published release [v5.1.1](https://github.com/synolia/SyliusAkeneoPlugin/releases/tag/v5.1.1) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+2. 🎉 Merged PR [#240](https://github.com/synolia/SyliusAkeneoPlugin/pull/240) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+3. 💪 Opened PR [#240](https://github.com/synolia/SyliusAkeneoPlugin/pull/240) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+4. 🚀 Published release [v4.1.1](https://github.com/synolia/SyliusSchedulerCommandPlugin/releases/tag/v4.1.1) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+5. 🎉 Merged PR [#132](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/132) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+6. 💪 Opened PR [#132](https://github.com/synolia/SyliusSchedulerCommandPlugin/pull/132) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+7. 🚀 Published release [v5.1.0](https://github.com/synolia/SyliusAkeneoPlugin/releases/tag/v5.1.0) in [synolia/SyliusAkeneoPlugin](https://github.com/synolia/SyliusAkeneoPlugin)
+8. 🚀 Published release [v4.1.0](https://github.com/synolia/SyliusSchedulerCommandPlugin/releases/tag/v4.1.0) in [synolia/SyliusSchedulerCommandPlugin](https://github.com/synolia/SyliusSchedulerCommandPlugin)
+9. 🚀 Published release [v2.3.0](https://github.com/synolia/SyliusMaintenancePlugin/releases/tag/v2.3.0) in [synolia/SyliusMaintenancePlugin](https://github.com/synolia/SyliusMaintenancePlugin)
+10. 🚀 Published release [v3.2.0](https://github.com/synolia/SyliusMailTesterPlugin/releases/tag/v3.2.0) in [synolia/SyliusMailTesterPlugin](https://github.com/synolia/SyliusMailTesterPlugin)
 <!--END_SECTION:activity-->
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=oallain&show_icons=true&locale=en" alt="oallain" /></p>
